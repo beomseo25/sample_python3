@@ -28,4 +28,4 @@ jobs:
 
     - name: Run Tests
       # tests 폴더 안에 있는 test_health.py 등을 자동으로 검사합니다.
-      run: pytest tests/
+      run: python -m pytest tests/
